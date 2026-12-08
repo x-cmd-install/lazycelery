@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4246132,
       "digest": "sha256:6be32b2a6fd92656a6de8cc9ff03e41de61103d084dfed75ebc8455dcab8c09f",
-      "download_count": 105,
+      "download_count": 106,
       "created_at": "2026-03-08T16:33:11Z",
       "updated_at": "2026-03-08T16:33:11Z",
       "browser_download_url": "https://github.com/Fguedes90/lazycelery/releases/download/v0.8.3/lazycelery-linux-x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3476173,
       "digest": "sha256:b2def00f014d3abeaed8691f3d49740ea5eb8a796e1d40d6544cc31875429f02",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-03-08T16:35:18Z",
       "updated_at": "2026-03-08T16:35:18Z",
       "browser_download_url": "https://github.com/Fguedes90/lazycelery/releases/download/v0.8.3/lazycelery-windows-x86_64.exe.zip"
